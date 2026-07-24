@@ -145,9 +145,6 @@ Visualization	Power BI
 ├── README.md
 │
 └── LICENSE
-📸 Dashboard Preview
-
-(Insert screenshots here)
 
 Executive Dashboard
 Sales Performance
